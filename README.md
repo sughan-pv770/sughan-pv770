@@ -1,60 +1,43 @@
 <div align="center">
-
-  <!-- Custom Local SVG Header Banner (100% Reliable) -->
-  <img src="./assets/header-banner.svg" width="100%" alt="Sughan P V — AI & Data Science Header Banner" />
-
-  <br/><br/>
-
-  <!-- Dynamic Typing Subtitle -->
-  <a href="https://sughan.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Machine+Learning+%26+Generative+AI+Engineer;Author+of+smartml-assistant+on+PyPI;Google+Student+Ambassador+%7C+Tech+Community+Lead;Building+Scalable+AI+Pipelines+%26+Backend+Systems" alt="Typing SVG" />
-  </a>
-
-  <br/>
-
-  <!-- Primary Action & Social Badges -->
-  <p align="center">
-    <a href="https://sughan.netlify.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-sughan.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://pypi.org/project/smartml-assistant/" target="_blank">
-      <img src="https://img.shields.io/badge/PyPI-smartml--assistant-3776AB?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI" />
-    </a>
-    <a href="https://linkedin.com/in/sughan-pv-535908336" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:sughan.7002@gmail.com">
-      <img src="https://img.shields.io/badge/Email-sughan.7002%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://instagram.com/sughan_710" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-%40sughan__710-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
-  </p>
-
+  <img src="./assets/header-banner.svg" width="100%" alt="Sughan P V — AI & Data Science" />
 </div>
+
+<p align="center">
+  <a href="https://sughan.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-sughan.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://pypi.org/project/smartml-assistant/" target="_blank"><img src="https://img.shields.io/badge/PyPI-smartml--assistant-3776AB?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI" /></a>
+  <a href="https://linkedin.com/in/sughan-pv-535908336" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sughan.7002@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/sughan_710" target="_blank"><img src="https://img.shields.io/badge/Instagram-%40sughan__710-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
 ---
 
-### 👨‍💻 About Me
-
-I am a **B.Tech Artificial Intelligence & Data Science** student focused on engineering **production-ready ML pipelines**, **computer vision systems**, and **developer-first AI tooling**.
+### ⚡ Developer Profile
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🎯 Current Focus &amp; Impact</h4>
+    <td width="55%" valign="top">
+
+```yaml
+name: Sughan P V
+role: AI & Data Science Engineer
+education: B.Tech in Artificial Intelligence & Data Science
+community: Google Student Ambassador
+open_source: Author of smartml-assistant (PyPI)
+focus:
+  - Generative AI & LLM Architectures
+  - Computer Vision & Deep Learning
+  - Production MLOps & FastAPI Backends
+```
+
+  </td>
+    <td width="45%" valign="top">
+      <h4>🎯 What I Build</h4>
       <ul>
-        <li>🔭 <b>Focus:</b> Generative AI architectures, Deep Learning &amp; MLOps</li>
-        <li>📦 <b>Open-Source:</b> Author of <a href="https://pypi.org/project/smartml-assistant/"><code>smartml-assistant</code></a> on PyPI</li>
-        <li>🎓 <b>Leadership:</b> <b>Google Student Ambassador</b> — leading tech sessions &amp; hackathons</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚡ Engineering Strengths</h4>
-      <ul>
-        <li>💡 <b>Problem Solving:</b> Translating DSA &amp; math into clean, fast software</li>
-        <li>🚀 <b>Backend &amp; APIs:</b> High-throughput FastAPI &amp; Django services</li>
-        <li>💬 <b>Ask Me About:</b> Python optimization, PyPI publishing &amp; End-to-End DL</li>
+        <li><b>Automated ML Tooling:</b> End-to-end preprocessing, benchmarking &amp; evaluation.</li>
+        <li><b>Intelligent Pipelines:</b> Scalable Python &amp; FastAPI services for AI inference.</li>
+        <li><b>Computer Vision:</b> Real-time detection, tracking &amp; visual intelligence.</li>
+        <li><b>Community Impact:</b> Leading hackathons, workshops &amp; developer sessions as a <b>Google Student Ambassador</b>.</li>
       </ul>
     </td>
   </tr>
@@ -64,28 +47,30 @@ I am a **B.Tech Artificial Intelligence & Data Science** student focused on engi
 
 ### 📦 Featured Open-Source: `smartml-assistant`
 
-<div align="center">
-  <table width="100%">
-    <tr>
-      <td align="center" style="padding: 20px;">
-        <h3>🚀 Automated Machine Learning Toolkit</h3>
-        <p>A streamlined Python library built to automate dataset preprocessing, model benchmarking, and ML experiment evaluation.</p>
-        <p>
-          <a href="https://pypi.org/project/smartml-assistant/" target="_blank">
-            <img src="https://img.shields.io/pypi/v/smartml-assistant?style=for-the-badge&logo=pypi&logoColor=white&color=3776AB" alt="PyPI Version" />
-          </a>
-          <a href="https://pypi.org/project/smartml-assistant/" target="_blank">
-            <img src="https://img.shields.io/pypi/dm/smartml-assistant?style=for-the-badge&logo=pypi&logoColor=white&color=00C7B7" alt="PyPI Downloads" />
-          </a>
-          <a href="https://pypi.org/project/smartml-assistant/" target="_blank">
-            <img src="https://img.shields.io/pypi/pyversions/smartml-assistant?style=for-the-badge&logo=python&logoColor=white&color=0EA5E9" alt="Python Versions" />
-          </a>
-        </p>
-        <pre><code>pip install smartml-assistant</code></pre>
-      </td>
-    </tr>
-  </table>
-</div>
+<table>
+  <tr>
+    <td width="65%" valign="top">
+      <h4>🚀 Automated Machine Learning Toolkit on PyPI</h4>
+      <p>A streamlined Python library engineered to automate dataset preprocessing, model benchmarking, and ML experiment evaluation with minimal boilerplate.</p>
+
+```bash
+pip install smartml-assistant
+```
+
+  </td>
+    <td width="35%" align="center" valign="middle">
+      <a href="https://pypi.org/project/smartml-assistant/" target="_blank">
+        <img src="https://img.shields.io/pypi/v/smartml-assistant?style=for-the-badge&logo=pypi&logoColor=white&color=3776AB" alt="PyPI Version" />
+      </a><br/><br/>
+      <a href="https://pypi.org/project/smartml-assistant/" target="_blank">
+        <img src="https://img.shields.io/pypi/dm/smartml-assistant?style=for-the-badge&logo=pypi&logoColor=white&color=00C7B7" alt="PyPI Downloads" />
+      </a><br/><br/>
+      <a href="https://pypi.org/project/smartml-assistant/" target="_blank">
+        <img src="https://img.shields.io/pypi/pyversions/smartml-assistant?style=for-the-badge&logo=python&logoColor=white&color=0EA5E9" alt="Python Versions" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -122,18 +107,12 @@ I am a **B.Tech Artificial Intelligence & Data Science** student focused on engi
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sughan-pv770&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=2dd4bf&point=f8fafc&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </div>
 
-<br/>
+---
 
 ### 🏆 GitHub Trophies
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=sughan-pv770&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </div>
 
 ---
