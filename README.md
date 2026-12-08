@@ -88,31 +88,10 @@ pip install smartml-assistant
 
 ---
 
-### 📊 GitHub Analytics & Activity
+### 📊 GitHub Activity & Streak
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center">
-        <img height="175em" src="https://github-readme-stats.vercel.app/api?username=sughan-pv770&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=2dd4bf&text_color=cbd5e1" alt="GitHub Stats" />
-      </td>
-      <td align="center">
-        <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sughan-pv770&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sughan-pv770&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=2dd4bf&currStreakLabel=38bdf8" alt="Streak Stats" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sughan-pv770&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=2dd4bf&point=f8fafc&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sughan-pv770&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
 </div>
 
 ---
