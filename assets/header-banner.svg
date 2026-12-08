@@ -1,0 +1,91 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#091526" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(35) scale(380 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 200) rotate(-20) scale(360 220)">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#2DD4BF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="300" y1="90" x2="900" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#99F6E4" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="280" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="280" rx="16" fill="url(#glowLeft)" />
+  <rect width="1200" height="280" rx="16" fill="url(#glowRight)" />
+
+  <!-- Subtle Neural / Geometric Constellation -->
+  <g stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.2">
+    <line x1="90" y1="60" x2="180" y2="110" />
+    <line x1="180" y1="110" x2="130" y2="200" />
+    <line x1="180" y1="110" x2="260" y2="75" />
+    <line x1="1020" y1="70" x2="1110" y2="130" />
+    <line x1="1110" y1="130" x2="1040" y2="215" />
+    <line x1="1040" y1="215" x2="940" y2="175" />
+  </g>
+  <g fill="#38BDF8" fill-opacity="0.45">
+    <circle cx="90" cy="60" r="3">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="180" cy="110" r="4">
+      <animate attributeName="r" values="3.5;5;3.5" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="130" cy="200" r="2.5" />
+    <circle cx="260" cy="75" r="2.5" />
+    <circle cx="1020" cy="70" r="3" />
+    <circle cx="1110" cy="130" r="4">
+      <animate attributeName="r" values="3.5;5;3.5" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1040" cy="215" r="3">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="940" cy="175" r="2.5" />
+  </g>
+
+  <!-- Top Status Pill -->
+  <rect x="455" y="42" width="290" height="28" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="476" cy="56" r="4" fill="#2DD4BF">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="608" y="60" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">AI · ML · OPEN SOURCE</text>
+
+  <!-- Main Name -->
+  <text x="600" y="136" text-anchor="middle" fill="url(#textGrad)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="2">SUGHAN P V</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="178" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="19" font-weight="500" letter-spacing="0.5">
+    B.Tech AI &amp; Data Science  ·  Google Student Ambassador  ·  PyPI Author
+  </text>
+
+  <!-- Bottom Accent Divider -->
+  <rect x="180" y="224" width="840" height="2" rx="1" fill="url(#accentLine)" />
+
+  <!-- Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="15.5" stroke="#1E293B" stroke-width="1" />
+</svg>
